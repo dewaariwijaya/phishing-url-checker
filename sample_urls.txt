@@ -1,0 +1,16 @@
+# Sample URLs for phishing-url-checker
+# One URL per line. Lines starting with # are ignored.
+# These are illustrative examples for testing the scorer offline —
+# they are not live phishing pages and most do not resolve.
+# Run: python3 phishing_url_checker.py --file sample_urls.txt
+
+https://www.google.com
+https://github.com/dewaariwijaya
+http://192.168.1.10/login.php
+https://paypal-secure-login.xyz/verify/account
+https://xn--pple-43d.com/signin
+https://bit.ly/3abcXYZ
+https://www.paypal.com@evil-login.top/update
+https://amaz0n-support-verify-now.club/free-prize.exe
+https://www.amazon.com/
+https://secure-login.microsoft-support.live/update-password
